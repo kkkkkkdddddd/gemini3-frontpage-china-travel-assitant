@@ -1,0 +1,8 @@
+{
+  "name": "China Travel AI",
+  "description": "A comprehensive China tourism recommendation assistant featuring AI-powered itinerary planning with D3 visualizations and a magic travel photo editor using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
